@@ -6,6 +6,7 @@
 #include "ipa.dtsi"
 
 &ipa_hw {
+	qcom,qmp = <&aoss_qmp>;
 	reg = <0x0 0x3e00000 0x0 0xb0000>,
 		<0x0 0x3e00000 0x0 0x100000>;
 	qcom,ipa-cfg-offset = <0x0114000>;
