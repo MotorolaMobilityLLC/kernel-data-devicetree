@@ -7,7 +7,7 @@
 
 &ipa_hw {
 	qcom,qmp = <&aoss_qmp>;
-	reg = <0x0 0x3e00000 0x0 0xb0000>,
+	reg = <0x0 0x3e00000 0x0 0xec000>,
 		<0x0 0x3e00000 0x0 0x100000>;
 	qcom,ipa-cfg-offset = <0x0114000>;
 	qcom,ipa-hw-ver = <27>; /* IPA core version = IPAv7.1 */
@@ -76,7 +76,8 @@
 	};
 
 	ipa_smmu_wlan: ipa_smmu_wlan {
-        iommus = <&apps_smmu 0x1C1 0x0>;
+        	iommus = <&apps_smmu 0x1C1 0x0>;
+		qcom,ipa-dma-addr-pool = <0x20000000 0x20000000>;
 	};
 
 	ipa_smmu_uc: ipa_smmu_uc {
