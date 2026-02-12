@@ -1,6 +1,6 @@
 ifeq ($(CONFIG_ARCH_ART),y)
 dtbo-y += art-ipa.dtbo
-# dtbo-y += art-smem-mailbox.dtbo
+dtbo-y += art-smem-mailbox.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_CANOE),y)
