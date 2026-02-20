@@ -3,6 +3,10 @@ dtbo-y += art-ipa.dtbo
 dtbo-y += art-smem-mailbox.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_PEBBLE),y)
+dtbo-y += pebble-ipa.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_CANOE),y)
 dtbo-y += canoe-ipa.dtbo
 dtbo-y += canoe-smem-mailbox.dtbo
