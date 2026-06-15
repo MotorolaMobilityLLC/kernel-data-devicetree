@@ -1,3 +1,7 @@
+ifeq ($(CONFIG_ARCH_COAST),y)
+dtbo-y += coast-ipa.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_ART),y)
 dtbo-y += art-ipa.dtbo
 dtbo-y += art-smem-mailbox.dtbo
