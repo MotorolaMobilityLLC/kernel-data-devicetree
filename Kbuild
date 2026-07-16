@@ -66,6 +66,10 @@ ifeq ($(CONFIG_ARCH_PEBBLE),y)
 dtbo-y += pebble-smem-mailbox.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_COAST),y)
+dtbo-y += coast-smem-mailbox.dtbo
+endif
+
 always-y	:= $(dtb-y) $(dtbo-y)
 subdir-y	:= $(dts-dirs)
 clean-files	:= *.dtb *.dtbo
