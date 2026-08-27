@@ -49,6 +49,8 @@
 	qcom,bus-vector-names = "MIN", "SVS2", "SVS", "NOMINAL",
 		"TURBO";
 
+	#address-cells=<1>;
+	#size-cells=<1>;
 	ipa_smmu_ap_partition: ipa_smmu_ap_partition {
 		iommu-addresses = <&ipa_smmu_ap 0x0 0x20000000>,
 			<&ipa_smmu_ap 0x40000000 0xC0000000>;
